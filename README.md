@@ -26,6 +26,5 @@ Mi objetivo es seguir aprendiendo y evolucionando.
 
 ---
 ### 📬 ¿Hablamos?
-Si quieres saber más sobre mis proyectos o simplemente charlar sobre código, ¡no dudes en contactarme!
 
 [![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristina-colet-corredera-a20291370/)
