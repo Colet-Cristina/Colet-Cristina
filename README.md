@@ -28,3 +28,8 @@ Mi objetivo es seguir aprendiendo y evolucionando.
 ### 📬 ¿Hablamos?
 
 [![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristina-colet-corredera-a20291370/)
+
+---
+
+> [!WARNING]
+> Desarrolladora junior probando cosas. Por favor, no alimenten a los bugs (ya crecen solos).
